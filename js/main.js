@@ -48,7 +48,7 @@
       "menu.sweets.1.name": "كنافة بالقهوة",
       "menu.sweets.2.name": "كرواسون زبدة",
       "menu.sweets.3.name": "تشيز كيك بسكويت اللوتس",
-      "menu.currency": "جميع الأسعار بالريال السعودي",
+      "menu.currency": "جميع الأسعار بالدينار الكويتي",
 
       "why.eyebrow": "تفاصيل نهتم بها",
       "why.title": "لماذا \"ركوة\"؟",
@@ -131,7 +131,7 @@
       "menu.sweets.1.name": "Coffee Kunafa",
       "menu.sweets.2.name": "Butter Croissant",
       "menu.sweets.3.name": "Lotus Biscoff Cheesecake",
-      "menu.currency": "All prices in Saudi Riyal (SAR)",
+      "menu.currency": "All prices in Kuwaiti Dinar (KWD)",
 
       "why.eyebrow": "Details we obsess over",
       "why.title": "Why Rakwa?",
